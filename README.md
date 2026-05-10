@@ -1,2 +1,2 @@
 # datalineage
-Projeto  em   para data   lineage
+Projeto  em sql  para data  lineage
